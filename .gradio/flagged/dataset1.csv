@@ -1,0 +1,3 @@
+1. Person Age,2. Person Gender,3. Person Education,4. Person Annual Income ($),5. Person Employment Experience (Years),6. Person Home Ownership,7. Loan Amount Requested ($),8. Loan Intent,9. Loan Interest Rate (%),10. Loan % of Income,11. Credit History Length (Years),"12. Credit Score (e.g., FICO)",13. Previous Loan Defaults on File,Decision,timestamp
+28,male,Doctorate,60000,11,MORTGAGE,10000,DEBTCONSOLIDATION,12.16,0.07,4,524,Yes,"❌ Loan Rejected
+Probability of Default (P(Default=1)): 0.01%",2025-12-14 23:28:20.509191
